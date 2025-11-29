@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Aisha Rahman",
+    "date": "Oct 5, 2025",
+    "rating": 5,
+    "text": "Amazing service — quick, professional, and exceeded my expectations. Highly recommended!"
+  },
+  {
+    "id": 2,
+    "name": "Rafiq Hossain",
+    "date": "Sep 28, 2025",
+    "rating": 4,
+    "text": "Very good overall. A couple of small issues but customer support resolved them fast."
+  },
+  {
+    "id": 3,
+        "name": "Maya Khan",
+    "date": "Aug 19, 2025",
+    "rating": 5,
+    "text": "Lovely experience. The team was friendly and the result was perfect for my needs."
+  },
+  {
+    "id": 4,
+    "name": "Tariq Islam",
+    "date": "Jul 02, 2025",
+    "rating": 3,
+    "text": "Good but could improve on delivery time. Product quality was fine."
+  },
+  {
+    "id": 5,
+    "name": "Nadia Akter",
+    "date": "Jun 11, 2025",
+    "rating": 4,
+    "text": "Nice balance of price and quality. Will buy again."
+  },
+  {
+    "id": 6,
+    "name": "Sadia Noor",
+    "date": "May 22, 2025",
+    "rating": 5,
+    "text": "Exceeded expectations. Beautifully done and very responsive team."
+  },
+  {
+    "id": 7,
+    "name": "Kamal Uddin",
+    "date": "Apr 14, 2025",
+    "rating": 4,
+    "text": "Solid product. Documentation could be clearer but support is helpful."
+  },
+  {
+    "id": 8,
+    "name": "Lina Farzana",
+    "date": "Mar 03, 2025",
+    "rating": 5,
+    "text": "I loved the attention to detail. The UI looked gorgeous and worked smoothly."
+  },
+  {
+    "id": 9,
+    "name": "Rashed Chowdhury",
+    "date": "Jan 30, 2025",
+    "rating": 4,
+    "text": "Great value. Minor bugs but they fixed them quickly."
+  }
+]

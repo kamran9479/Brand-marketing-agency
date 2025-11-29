@@ -1,0 +1,183 @@
+{
+  "services": [
+    {
+      "id": "srv001",
+      "title": "Facebook Ads Management",
+      "description": "Targeted ad campaigns on Facebook to increase reach, engagement, and conversions.",
+      "features": [
+        "Audience research & targeting",
+        "Ad creative design",
+        "Campaign optimization",
+        "Performance reporting"
+      ],
+      "category": "Advertising",
+      "platform": "Facebook",
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 199
+      },
+      "image": "https://www.socialchamp.com/blog/wp-content/uploads/2024/11/boost-post-vs-facebook-ads.png"
+    },
+    {
+      "id": "srv002",
+      "title": "Instagram Ads Management",
+      "description": "Run high-performing Instagram ads to grow brand awareness and sales.",
+      "features": [
+        "Story & feed ads",
+        "Influencer collaboration",
+        "A/B testing",
+        "Analytics dashboard"
+      ],
+      "category": "Advertising",
+      "platform": "Instagram",
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 199
+      },
+      "image": "https://www.loomly.com/hubfs/Blogfeaturedimage-Instagramads_082324%20(1).png"
+    },
+    {
+      "id": "srv003",
+      "title": "TikTok Ads Management",
+      "description": "Engage younger audiences with creative TikTok ad campaigns.",
+      "features": [
+        "Video ad creation",
+        "Trend-based targeting",
+        "Budget optimization",
+        "Detailed insights"
+      ],
+      "category": "Advertising",
+      "platform": "TikTok",
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 249
+      },
+      "image": "https://www.bluehost.com/blog/wp-content/uploads/2025/01/TikTok-Ads-Manager-Unlocking-Effective-Campaigns.png"
+    },
+    {
+      "id": "srv004",
+      "title": "Social Media Page Setup",
+      "description": "Professional setup of Facebook, Instagram, and TikTok pages for your brand.",
+      "features": [
+        "Profile creation",
+        "Branding & visuals",
+        "Bio & description optimization",
+        "Initial content upload"
+      ],
+      "category": "Setup",
+      "platforms": [
+        "Facebook",
+        "Instagram",
+        "TikTok"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 99
+      },
+      "image": "https://entail.mayple.com/en-assets/mayple/socialmediamanagement-1702282769682.jpg"
+    },
+    {
+      "id": "srv005",
+      "title": "Page Management",
+      "description": "Ongoing management of your social media pages to keep them active and engaging.",
+      "features": [
+        "Content scheduling",
+        "Community engagement",
+        "Performance monitoring",
+        "Monthly reports"
+      ],
+      "category": "Management",
+      "platforms": [
+        "Facebook",
+        "Instagram",
+        "TikTok"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 299
+      },
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "srv006",
+      "title": "Follower Growth Service",
+      "description": "Boost your social media presence with increased followers.",
+      "features": [
+        "Organic growth strategies",
+        "Targeted audience reach",
+        "Engagement improvement"
+      ],
+      "category": "Growth",
+      "platforms": [
+        "Facebook",
+        "Instagram",
+        "TikTok"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 149
+      },
+      "image": "https://img.freepik.com/free-vector/flat-design-subscribe-followers-set_23-2150924018.jpg?semt=ais_incoming&w=740&q=80"
+    },
+    {
+      "id": "srv007",
+      "title": "Page Reviews & Ratings",
+      "description": "Enhance credibility with positive page reviews and ratings.",
+      "features": [
+        "Authentic reviews",
+        "Reputation management",
+        "Trust building"
+      ],
+      "category": "Reputation",
+      "platforms": [
+        "Facebook",
+        "Instagram"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 79
+      },
+      "image": "https://vki-drupal.s3.eu-west-1.amazonaws.com/prod/s3fs-public/2023-10/VELvector-shutterstock_2004980657-2k.jpg?VersionId=xUrtNt2Uf9fwH_tvAKm1WWEOO7NQQe_B"
+    },
+    {
+      "id": "srv008",
+      "title": "Web Application Development",
+      "description": "Custom web applications tailored to your business needs, from marketing dashboards to e-commerce solutions.",
+      "features": [
+        "Responsive design",
+        "Scalable architecture",
+        "API integration",
+        "User-friendly interface",
+        "Ongoing support & maintenance"
+      ],
+      "category": "Development",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 999
+      },
+      "image": "https://www.susla.edu/assets/susla/images/WebDevelopmentImage.jpeg"
+    },
+    {
+      "id": "srv009",
+      "title": "Graphics Design Services",
+      "description": "Creative and professional graphic design solutions to elevate your brand identity and marketing campaigns.",
+      "features": [
+        "Logo design & brand identity",
+        "Social media post design",
+        "Banner & flyer design",
+        "Business cards & stationery",
+        "Custom illustrations"
+      ],
+      "category": "Design",
+      "platforms": ["Web", "Social Media", "Print"],
+      "pricing": {
+        "currency": "USD",
+        "starting_from": 199
+      },
+      "image": "https://wearebluegrass.com/wp-content/uploads/2024/05/importance-of-graphic-design-services-in-digital-marketing-2.png"
+    }
+  ]
+}

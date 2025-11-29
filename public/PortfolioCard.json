@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "img": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Movie Portal Website",
+    "description": "A full-stack movie portal with custom search, dynamic routing, and admin dashboard.",
+    "media": "React, Tailwind, Node.js",
+    "skills": ["React.js", "Tailwind CSS", "Express.js", "MongoDB"]
+  },
+  {
+    "id": 2,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Digital Agency Landing Page",
+    "description": "Responsive landing page for a digital marketing agency with animated sections.",
+    "media": "React, Tailwind",
+    "skills": ["React", "JavaScript", "Framer Motion", "UI/UX"]
+  },
+  {
+    "id": 3,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "E-commerce Website",
+    "description": "Feature-rich e-commerce store with product filters, cart, and user authentication.",
+    "media": "MERN Stack",
+    "skills": ["React.js", "Node.js", "MongoDB", "JWT Auth"]
+  },
+  {
+    "id": 4,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Social Media Manager Portfolio",
+    "description": "Portfolio showcasing social media strategy, ads campaign results, and brand designs.",
+    "media": "Canva, Meta Ads",
+    "skills": ["Meta Ads", "Content Creation", "Marketing Strategy", "Branding"]
+  },
+  {
+    "id": 5,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Travel Agency Website",
+    "description": "Travel agency website with tour packages, booking system, and blog section.",
+    "media": "React, Tailwind",
+    "skills": ["React", "Tailwind", "API Integration", "UI/UX"]
+  },
+  {
+    "id": 6,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Travel Agency Website",
+    "description": "Travel agency website with tour packages, booking system, and blog section.",
+    "media": "React, Tailwind",
+    "skills": ["React", "Tailwind", "API Integration", "UI/UX"]
+  },
+  {
+    "id": 7,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Travel Agency Website",
+    "description": "Travel agency website with tour packages, booking system, and blog section.",
+    "media": "React, Tailwind",
+    "skills": ["React", "Tailwind", "API Integration", "UI/UX"]
+  },
+  {
+    "id": 8,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Travel Agency Website",
+    "description": "Travel agency website with tour packages, booking system, and blog section.",
+    "media": "React, Tailwind",
+    "skills": ["React", "Tailwind", "API Integration", "UI/UX"]
+  },
+  {
+    "id": 9,
+    "img": "https://img.freepik.com/free-photo/close-up-coffee-table-with-two-colleague_197531-344.jpg?semt=ais_incoming&w=740&q=80",
+    "title": "Travel Agency Website",
+    "description": "Travel agency website with tour packages, booking system, and blog section.",
+    "media": "React, Tailwind",
+    "skills": ["React", "Tailwind", "API Integration", "UI/UX"]
+  }
+]
+
